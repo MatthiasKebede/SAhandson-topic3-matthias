@@ -1,4 +1,6 @@
 com\softwareanalytics\bank\BankAccountTest$ConstructorTests.class
+com\softwareanalytics\bank\BankAccountTest$InterestTests.class
 com\softwareanalytics\bank\BankAccountTest$WithdrawTests.class
+com\softwareanalytics\bank\BankAccountTest$TransferTests.class
 com\softwareanalytics\bank\BankAccountTest$DepositTests.class
 com\softwareanalytics\bank\BankAccountTest.class
